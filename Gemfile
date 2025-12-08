@@ -22,7 +22,7 @@ group :development, :test do
 end
 
 
-gem "active_model_serializers", "~> 0.10.15"
+gem "active_model_serializers", "~> 0.10.16"
 
 gem "pg", "~> 1.6"
 
